@@ -6,7 +6,7 @@
 ✅ This is **distributed consensus + durability + observability**. ⚙️🛡️🔭
 
 ---
-
+ 
 
 
 ## What this project delivers
